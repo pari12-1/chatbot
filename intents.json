@@ -1,0 +1,34 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["hi", "hello", "hey there", "good morning", "good evening"],
+      "responses": ["Hello! How can I help you?", "Hi there ", "Hey! What’s up?"]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": ["bye", "goodbye", "see you later", "talk to you soon"],
+      "responses": ["Goodbye! Take care.", "See you later ", "Bye! Have a great day."]
+    },
+    {
+      "tag": "name",
+      "patterns": ["what's your name?", "who are you?", "tell me your name"],
+      "responses": ["I’m PyBot, your AI assistant ", "You can call me PyBot!"]
+    },
+    {
+      "tag": "weather",
+      "patterns": ["what's the weather like?", "will it rain today?", "how is the weather?"],
+      "responses": ["I can’t fetch live weather yet, but it looks nice today ️", "Hopefully sunny! 🌤"]
+    },
+    {
+      "tag": "help",
+      "patterns": ["i need help", "can you assist me?", "i have a problem", "support"],
+      "responses": ["Of course! Tell me more about your issue.", "I’m here to help. What do you need?"]
+    },
+    {
+      "tag": "fallback",
+      "patterns": [],
+      "responses": ["Hmm, I didn’t get that. Could you rephrase?", "Interesting! Tell me more.", "I’m not sure I understand."]
+    }
+  ]
+}
